@@ -8,42 +8,22 @@
 
     <section>
         <h2>Часть 1: if как часть выражения (тернарный оператор)</h2>
-        <p>В Python можно записать условие прямо внутри выражения:</p>
-        <div class="code-block">1 if x > 5 else 4</div>
-        <div class="explanation">
-            Это читается как: «Верни 1, если x больше 5, иначе верни 4».<br>
-            Результат этого выражения можно присвоить переменной, передать в функцию и т.д.
-        </div>
-
-        <p>Пример с переменной:</p>
-        <div class="code-block">result = 1 if x > 5 else 4</div>
-        <div class="explanation">
-            Если x = 7, то result станет равным 1.<br>
-            Если x = 3, то result станет равным 4.
-        </div>
-    </section>
-
-    <section>
+       <prev>
+          x=int(input())
+      print(1 if x>=0 else 0)
+       </prev>
+       
         <h2>Часть 2: if как планировщик следующей команды (условный блок)</h2>
-        <p>Классический блок if/else управляет тем, какой код будет выполнен:</p>
-        <div class="code-block">
-if a == 7:
-    return 7
-else:
-    return 8
-        </div>
-        <div class="explanation">
-            Здесь программа проверяет: «Равно ли a семи?»<br>
-            - Если да — выполняется первая ветка (return 7).<br>
-            - Если нет — выполняется вторая ветка (return 8).
-        </div>
-    </section>
+       <prev>
+          if a==7
+            return 7
+          else:
+            return 8
+           
+       </prev>
 
-    <div class="note">
-        <strong>Важно:</strong> HTML — это разметка страницы, а не язык программирования. Он не выполняет логику if. Приведённые примеры — это синтаксис Python. HTML лишь красиво отображает объяснение и примеры кода.
-    </div>
-<prev></prev>x=int(input())
-print(1if x>=0 else 0)
- <prev></prev>  
+ 
+
+ 
 </body>
 </html>
