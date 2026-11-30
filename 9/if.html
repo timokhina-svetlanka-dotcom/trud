@@ -1,44 +1,10 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <title>Как работает if: два случая</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-        h1 { color: #2c3e50; }
-        h2 { color: #34495e; border-bottom: 2px solid #eee; padding-bottom: 8px; margin-top: 30px; }
-        .code-block {
-            background-color: #f4f4f4;
-            border-left: 4px solid #3498db;
-            padding: 15px;
-            font-family: "Courier New", Courier, monospace;
-            color: #d35400;
-            white-space: pre-wrap;
-        }
-        .explanation {
-            margin-top: 10px;
-            color: #555;
-        }
-        .note {
-            background: #fff3cd;
-            border: 1px solid #ffeeba;
-            padding: 12px;
-            border-radius: 4px;
-            margin-top: 20px;
-            color: #856404;
-        }
-    </style>
+   
 </head>
 <body>
-
-    <h1>Как работает конструкция if: два разных случая</h1>
+<h1>Как работает конструкция if: два разных случая</h1>
 
     <section>
         <h2>Часть 1: if как часть выражения (тернарный оператор)</h2>
@@ -46,5 +12,37 @@
         <div class="code-block">1 if x > 5 else 4</div>
         <div class="explanation">
             Это читается как: «Верни 1, если x больше 5, иначе верни 4».<br>
-            Результат
+            Результат этого выражения можно присвоить переменной, передать в функцию и т.д.
+        </div>
 
+        <p>Пример с переменной:</p>
+        <div class="code-block">result = 1 if x > 5 else 4</div>
+        <div class="explanation">
+            Если x = 7, то result станет равным 1.<br>
+            Если x = 3, то result станет равным 4.
+        </div>
+    </section>
+
+    <section>
+        <h2>Часть 2: if как планировщик следующей команды (условный блок)</h2>
+        <p>Классический блок if/else управляет тем, какой код будет выполнен:</p>
+        <div class="code-block">
+if a == 7:
+    return 7
+else:
+    return 8
+        </div>
+        <div class="explanation">
+            Здесь программа проверяет: «Равно ли a семи?»<br>
+            - Если да — выполняется первая ветка (return 7).<br>
+            - Если нет — выполняется вторая ветка (return 8).
+        </div>
+    </section>
+
+    <div class="note">
+        <strong>Важно:</strong> HTML — это разметка страницы, а не язык программирования. Он не выполняет логику if. Приведённые примеры — это синтаксис Python. HTML лишь красиво отображает объяснение и примеры кода.
+    </div>
+
+   
+</body>
+</html>
